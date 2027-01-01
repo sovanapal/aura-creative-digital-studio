@@ -1,11 +1,45 @@
-<div align="center">
+⚡ TECH DISCOVERY HUB
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Where Curiosity Meets Code. Where Ideas Become Innovation.
 
-  <h1>Built with AI Studio</h2>
+Not just another tech directory. A creative space for the curious minds who love to explore, experiment, and build.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Welcome to Tech Discovery Hub — a technology playground designed to bring useful discoveries, AI tools, open-source projects, and developer resources into one creative experience.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+I believe technology isn't only about writing code. It's about imagination, problem-solving, design, and turning wild ideas into something real.
 
-</div>
+✦ THE EXPERIENCE
+
+- 🚀 Discover — Find interesting tech tools and digital resources.
+- 🧠 Explore — Dive into AI, development, and open-source projects.
+- 🔎 Search — Find discoveries without the endless scrolling.
+- 🔖 Save — Keep your favourite discoveries close.
+- 🎨 Create — Add and manage your own tech discoveries.
+- 📱 Go Mobile — Explore the native Android experience.
+
+◈ BUILT WITH
+
+"React" · "TypeScript" · "Vite"
+"Kotlin" · "Jetpack Compose" · "Material 3"
+
+🎨 THE CREATOR'S NOTE
+
+I'm a Computer Science & Technology student who loves the intersection of code, creativity, design, and innovation.
+
+I enjoy experimenting with technology, learning by building, and giving ordinary ideas an extraordinary touch.
+
+This project is part of that journey.
+
+⚡ THE PHILOSOPHY
+
+«Think creatively.
+Code fearlessly.
+Explore endlessly.
+Build something meaningful.»
+
+Made with curiosity, creativity & code.
+— Sovana Pal ✦
+
+---
+
+Always exploring. Always creating. Always evolving.

@@ -1,0 +1,6 @@
+{
+  "name": "Tech Discovery Hub",
+  "description": "Native Android Kotlin & Jetpack Compose project explorer with minimalist olive and cream Material 3 interactive preview, offline discovery management, and ready-to-download Android Studio source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
