@@ -1,45 +1,50 @@
-⚡ TECH DISCOVERY HUB
+✦ AURA — Creative Digital Studio
 
-Where Curiosity Meets Code. Where Ideas Become Innovation.
+Where creativity meets technology.
 
-Not just another tech directory. A creative space for the curious minds who love to explore, experiment, and build.
+AURA is a modern creative digital studio website that blends artistic design, thoughtful development, and digital innovation. Built to showcase a creative approach to web experiences through elegant layouts, expressive visuals, and a refined user interface.
 
-Welcome to Tech Discovery Hub — a technology playground designed to bring useful discoveries, AI tools, open-source projects, and developer resources into one creative experience.
+✨ Features
 
-I believe technology isn't only about writing code. It's about imagination, problem-solving, design, and turning wild ideas into something real.
+- Elegant, editorial-inspired design
+- Modern olive-and-cream colour palette
+- Responsive mobile-friendly layout
+- Interactive navigation
+- Creative project showcase
+- Smooth animations and transitions
+- Personal creator profile
+- Contact section with email integration
+- GitHub profile integration
 
-✦ THE EXPERIENCE
+🛠️ Technologies
 
-- 🚀 Discover — Find interesting tech tools and digital resources.
-- 🧠 Explore — Dive into AI, development, and open-source projects.
-- 🔎 Search — Find discoveries without the endless scrolling.
-- 🔖 Save — Keep your favourite discoveries close.
-- 🎨 Create — Add and manage your own tech discoveries.
-- 📱 Go Mobile — Explore the native Android experience.
+- React
+- TypeScript
+- HTML
+- CSS
+- JavaScript
 
-◈ BUILT WITH
+🎨 Design Direction
 
-"React" · "TypeScript" · "Vite"
-"Kotlin" · "Jetpack Compose" · "Material 3"
+AURA combines minimalism, artistic expression, elegant typography, and a warm visual identity to create a distinctive digital experience.
 
-🎨 THE CREATOR'S NOTE
+👩‍💻 Created By
 
-I'm a Computer Science & Technology student who loves the intersection of code, creativity, design, and innovation.
+Sovana Pal
 
-I enjoy experimenting with technology, learning by building, and giving ordinary ideas an extraordinary touch.
+Creative Student Developer | Web & App Developer | Creative Artist-Coder
 
-This project is part of that journey.
+Code is my canvas. Creativity is my signature.
 
-⚡ THE PHILOSOPHY
+🔗 Connect With Me
 
-«Think creatively.
-Code fearlessly.
-Explore endlessly.
-Build something meaningful.»
+- GitHub: "sovanapal" (https://github.com/sovanapal)
+- Email: "sovanapal55@gmail.com" (mailto:sovanapal55@gmail.com)
 
-Made with curiosity, creativity & code.
-— Sovana Pal ✦
+🚀 Project Vision
+
+To explore the intersection of creativity, technology, and design while building meaningful digital experiences.
 
 ---
 
-Always exploring. Always creating. Always evolving.
+Designed with creativity. Developed with curiosity. Powered by code.
